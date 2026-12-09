@@ -1,5 +1,3 @@
-# SubscriptionAuditor-BillSocker
-
 # Subscription Auditor & Alert System
 
 A Python tool that helps people avoid "bill shock" from forgotten free trials
